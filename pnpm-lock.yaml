@@ -47,8 +47,8 @@ importers:
         specifier: ^21.3.0
         version: 21.3.0
       '@commitlint/format':
-        specifier: ^21.2.3
-        version: 21.2.3
+        specifier: ^21.3.0
+        version: 21.3.0
       '@eslint/js':
         specifier: ^9.39.5
         version: 9.39.5
@@ -429,8 +429,8 @@ packages:
     resolution: {integrity: sha512-RifH+FmImozKBE6mozhF4K3r2RRKP7SMi/Q/zLCmExtp5e05lhHOUYqGBlFBAGNHaZxU/WYw1XuugYK9jQzqnA==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/format@21.2.3':
-    resolution: {integrity: sha512-KKwCjXYqA8r295uhLnulDXL9yekdXmj2yp2Q0XsBPhxQ2iPuvRE8F43j7g7yexo69wTdmUQmFz15jpderluzUQ==}
+  '@commitlint/format@21.3.0':
+    resolution: {integrity: sha512-iY/pqG9e+cgJoxN02oai+2iDzmCODrSOVn/C/ggDiEtUBRu+8jU+tvRz3ola+w7RNIPp9JPJNInQAkX77r9MiQ==}
     engines: {node: '>=22.12.0'}
 
   '@commitlint/is-ignored@21.2.3':
@@ -3818,7 +3818,7 @@ snapshots:
   '@commitlint/cli@21.2.4(typescript@5.9.3)':
     dependencies:
       '@commitlint/config-conventional': 21.3.0
-      '@commitlint/format': 21.2.3
+      '@commitlint/format': 21.3.0
       '@commitlint/lint': 21.2.4
       '@commitlint/load': 21.2.4(typescript@5.9.3)
       '@commitlint/read': 21.2.3
@@ -3847,9 +3847,9 @@ snapshots:
 
   '@commitlint/execute-rule@21.0.1': {}
 
-  '@commitlint/format@21.2.3':
+  '@commitlint/format@21.3.0':
     dependencies:
-      '@commitlint/types': 21.2.3
+      '@commitlint/types': 21.3.0
       picocolors: 1.1.1
 
   '@commitlint/is-ignored@21.2.3':
